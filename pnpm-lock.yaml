@@ -40,7 +40,7 @@ importers:
         version: 18.19.130
       tsx:
         specifier: ^4
-        version: 4.23.15
+        version: 4.23.16
       typescript:
         specifier: ^5.4
         version: 5.9.3
@@ -110,7 +110,7 @@ importers:
         version: 10.9.2(@types/node@18.19.130)(typescript@5.9.3)
       tsx:
         specifier: ^4
-        version: 4.23.15
+        version: 4.23.16
       typescript:
         specifier: ^5.4
         version: 5.9.3
@@ -694,8 +694,8 @@ packages:
       '@swc/wasm':
         optional: true
 
-  tsx@4.23.15:
-    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1290,7 +1290,7 @@ snapshots:
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
 
-  tsx@4.23.15:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.1
     optionalDependencies:
